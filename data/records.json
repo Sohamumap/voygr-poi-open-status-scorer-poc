@@ -1,0 +1,10 @@
+[
+ {"name": "Blue Door Café", "source": "directory", "loc": [37.77490, -122.41940], "signals": [{"kind": "open", "age_days": 900}]},
+ {"name": "The Blue Door", "source": "reviews", "loc": [37.77495, -122.41935], "signals": [{"kind": "open", "age_days": 6}, {"kind": "open", "age_days": 20}]},
+ {"name": "Blue Door Cafe", "source": "owner_site", "loc": [37.77488, -122.41950], "signals": [{"kind": "open", "age_days": 2}]},
+ {"name": "Marlow & Sons Hardware", "source": "directory", "loc": [37.78010, -122.41210], "signals": [{"kind": "open", "age_days": 400}]},
+ {"name": "Marlow and Sons Hardware", "source": "reviews", "loc": [37.78015, -122.41200], "signals": [{"kind": "closed_permanently", "age_days": 45}]},
+ {"name": "Marlow Sons Hardware", "source": "gov_license", "loc": [37.78012, -122.41205], "signals": [{"kind": "no_activity", "age_days": 30}]},
+ {"name": "Kito Ramen", "source": "directory", "loc": [37.76550, -122.42400], "signals": [{"kind": "open", "age_days": 500}]},
+ {"name": "Kito Ramen", "source": "social", "loc": [37.76552, -122.42405], "signals": [{"kind": "no_activity", "age_days": 200}]}
+]
